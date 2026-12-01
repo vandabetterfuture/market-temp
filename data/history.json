@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-07-22",
-    "score": 45,
-    "buy_percent": 24,
-    "hold_percent": 24,
-    "sell_percent": 52,
-    "leader": "META"
-  },
-  {
     "date": "2026-07-23",
     "score": 41,
     "buy_percent": 17,
@@ -718,5 +710,13 @@
     "hold_percent": 17,
     "sell_percent": 66,
     "leader": "RBLX"
+  },
+  {
+    "date": "2026-12-01",
+    "score": 37,
+    "buy_percent": 17,
+    "hold_percent": 27,
+    "sell_percent": 56,
+    "leader": "COST"
   }
 ]
