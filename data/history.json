@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-07-24",
-    "score": 40,
-    "buy_percent": 17,
-    "hold_percent": 24,
-    "sell_percent": 59,
-    "leader": "AAPL"
-  },
-  {
     "date": "2026-07-27",
     "score": 41,
     "buy_percent": 15,
@@ -718,5 +710,13 @@
     "hold_percent": 44,
     "sell_percent": 39,
     "leader": "RBLX"
+  },
+  {
+    "date": "2026-12-03",
+    "score": 46,
+    "buy_percent": 12,
+    "hold_percent": 59,
+    "sell_percent": 29,
+    "leader": "COST"
   }
 ]
