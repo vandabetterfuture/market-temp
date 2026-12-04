@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-07-27",
-    "score": 41,
-    "buy_percent": 15,
-    "hold_percent": 29,
-    "sell_percent": 56,
-    "leader": "MA"
-  },
-  {
     "date": "2026-07-28",
     "score": 40,
     "buy_percent": 15,
@@ -718,5 +710,13 @@
     "hold_percent": 59,
     "sell_percent": 29,
     "leader": "COST"
+  },
+  {
+    "date": "2026-12-04",
+    "score": 45,
+    "buy_percent": 17,
+    "hold_percent": 41,
+    "sell_percent": 42,
+    "leader": "TSLA"
   }
 ]
