@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-07-28",
-    "score": 40,
-    "buy_percent": 15,
-    "hold_percent": 29,
-    "sell_percent": 56,
-    "leader": "SNOW"
-  },
-  {
     "date": "2026-07-29",
     "score": 39,
     "buy_percent": 15,
@@ -718,5 +710,13 @@
     "hold_percent": 41,
     "sell_percent": 42,
     "leader": "TSLA"
+  },
+  {
+    "date": "2026-12-08",
+    "score": 39,
+    "buy_percent": 10,
+    "hold_percent": 32,
+    "sell_percent": 58,
+    "leader": "V"
   }
 ]
