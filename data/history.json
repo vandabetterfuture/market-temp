@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-07-31",
-    "score": 41,
-    "buy_percent": 15,
-    "hold_percent": 34,
-    "sell_percent": 51,
-    "leader": "V"
-  },
-  {
     "date": "2026-08-03",
     "score": 44,
     "buy_percent": 22,
@@ -718,5 +710,13 @@
     "hold_percent": 39,
     "sell_percent": 49,
     "leader": "LLY"
+  },
+  {
+    "date": "2026-12-11",
+    "score": 36,
+    "buy_percent": 8,
+    "hold_percent": 38,
+    "sell_percent": 54,
+    "leader": "PANW"
   }
 ]
