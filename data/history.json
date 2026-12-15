@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-04",
-    "score": 53,
-    "buy_percent": 24,
-    "hold_percent": 51,
-    "sell_percent": 25,
-    "leader": "ANET"
-  },
-  {
     "date": "2026-08-05",
     "score": 55,
     "buy_percent": 29,
@@ -718,5 +710,13 @@
     "hold_percent": 44,
     "sell_percent": 49,
     "leader": "PANW"
+  },
+  {
+    "date": "2026-12-15",
+    "score": 38,
+    "buy_percent": 5,
+    "hold_percent": 44,
+    "sell_percent": 51,
+    "leader": "V"
   }
 ]
