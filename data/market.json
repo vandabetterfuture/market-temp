@@ -1,83 +1,113 @@
 {
-  "generated_at": "2026-12-16T06:30:25.296270+00:00",
+  "generated_at": "2026-12-16T21:41:06.428458+00:00",
   "market_status": "Latest available close",
   "market_temperature": {
     "label": "Defensive",
-    "score": 38,
+    "score": 43,
     "buy_percent": 5,
-    "hold_percent": 44,
-    "sell_percent": 51
+    "hold_percent": 52,
+    "sell_percent": 43
   },
   "market_metrics": [
     {
       "label": "S&P 500",
-      "value": "697.43 (-1.11%)",
-      "change_percent": -1.11
+      "value": "696.15 (+1.10%)",
+      "change_percent": 1.1
     },
     {
       "label": "Nasdaq 100",
-      "value": "631.80 (-1.37%)",
-      "change_percent": -1.37
+      "value": "638.94 (+1.98%)",
+      "change_percent": 1.98
     },
     {
       "label": "VIX",
-      "value": "24.61",
-      "change_percent": -5.85
+      "value": "23.77",
+      "change_percent": 6.42
     },
     {
       "label": "Russell 2000",
-      "value": "260.92 (-0.89%)",
-      "change_percent": -0.89
+      "value": "258.54 (+0.77%)",
+      "change_percent": 0.77
     }
   ],
   "candidates": [
     {
-      "ticker": "V",
-      "signal": "BUY",
-      "score": 82,
-      "price": 428.69,
-      "change_percent": -0.17,
-      "rsi": 67.2,
-      "risk": "Low",
-      "reason": "Above 20-day trend, positive intermediate trend, healthy momentum."
-    },
-    {
       "ticker": "PANW",
       "signal": "BUY",
       "score": 75,
-      "price": 430.13,
-      "change_percent": -2.2,
-      "rsi": 69.5,
+      "price": 455.27,
+      "change_percent": 3.56,
+      "rsi": 72.7,
       "risk": "High",
       "reason": "Above 20-day trend, positive intermediate trend, strong one-month strength, high volatility."
     },
     {
       "ticker": "RBLX",
-      "signal": "HOLD",
-      "score": 66,
-      "price": 70.5,
-      "change_percent": -1.51,
-      "rsi": 87.7,
-      "risk": "High",
+      "signal": "BUY",
+      "score": 71,
+      "price": 69.46,
+      "change_percent": -3.06,
+      "rsi": 78.4,
+      "risk": "Medium",
       "reason": "Above 20-day trend, positive intermediate trend, overbought momentum, strong one-month strength."
-    },
-    {
-      "ticker": "MA",
-      "signal": "HOLD",
-      "score": 62,
-      "price": 656.65,
-      "change_percent": -0.71,
-      "rsi": 62.5,
-      "risk": "Low",
-      "reason": "Below 20-day trend, positive intermediate trend, healthy momentum."
     },
     {
       "ticker": "META",
       "signal": "HOLD",
+      "score": 66,
+      "price": 677.91,
+      "change_percent": 3.07,
+      "rsi": 67.7,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, strong one-month strength."
+    },
+    {
+      "ticker": "PLTR",
+      "signal": "HOLD",
+      "score": 66,
+      "price": 182.96,
+      "change_percent": 2.81,
+      "rsi": 65.0,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, strong one-month strength."
+    },
+    {
+      "ticker": "ANET",
+      "signal": "HOLD",
+      "score": 66,
+      "price": 204.11,
+      "change_percent": 7.16,
+      "rsi": 76.9,
+      "risk": "High",
+      "reason": "Above 20-day trend, positive intermediate trend, overbought momentum, strong one-month strength."
+    },
+    {
+      "ticker": "IONQ",
+      "signal": "HOLD",
+      "score": 61,
+      "price": 29.97,
+      "change_percent": 0.71,
+      "rsi": 64.9,
+      "risk": "High",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, strong one-month strength."
+    },
+    {
+      "ticker": "ASML",
+      "signal": "HOLD",
       "score": 58,
-      "price": 659.14,
-      "change_percent": -4.03,
-      "rsi": 65.5,
+      "price": 1329.46,
+      "change_percent": 4.52,
+      "rsi": 53.0,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
+    },
+    {
+      "ticker": "CEG",
+      "signal": "HOLD",
+      "score": 58,
+      "price": 252.0,
+      "change_percent": 4.01,
+      "rsi": 58.7,
       "risk": "Medium",
       "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
     },
@@ -85,109 +115,69 @@
       "ticker": "CDNS",
       "signal": "HOLD",
       "score": 58,
-      "price": 305.74,
-      "change_percent": 1.81,
-      "rsi": 50.9,
+      "price": 307.23,
+      "change_percent": 1.64,
+      "rsi": 56.7,
       "risk": "Medium",
       "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
     },
     {
-      "ticker": "AVGO",
+      "ticker": "NFLX",
       "signal": "HOLD",
-      "score": 53,
-      "price": 348.12,
-      "change_percent": -0.76,
-      "rsi": 62.7,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
+      "score": 58,
+      "price": 59.6,
+      "change_percent": 1.76,
+      "rsi": 50.7,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
     },
     {
-      "ticker": "PLTR",
+      "ticker": "SNOW",
       "signal": "HOLD",
-      "score": 53,
-      "price": 175.89,
-      "change_percent": -2.19,
-      "rsi": 63.4,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
-    },
-    {
-      "ticker": "MRVL",
-      "signal": "HOLD",
-      "score": 53,
-      "price": 147.51,
-      "change_percent": -0.91,
-      "rsi": 51.7,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
-    },
-    {
-      "ticker": "ANET",
-      "signal": "HOLD",
-      "score": 53,
-      "price": 189.23,
-      "change_percent": -0.17,
-      "rsi": 57.4,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
-    },
-    {
-      "ticker": "RKLB",
-      "signal": "HOLD",
-      "score": 53,
-      "price": 56.92,
-      "change_percent": 1.93,
-      "rsi": 62.0,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
-    },
-    {
-      "ticker": "IONQ",
-      "signal": "HOLD",
-      "score": 53,
-      "price": 28.4,
-      "change_percent": -2.07,
-      "rsi": 61.4,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
+      "score": 58,
+      "price": 280.84,
+      "change_percent": -0.39,
+      "rsi": 54.8,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
     },
     {
       "ticker": "SNPS",
       "signal": "HOLD",
       "score": 53,
-      "price": 453.55,
-      "change_percent": 4.26,
-      "rsi": 57.1,
+      "price": 451.12,
+      "change_percent": 0.87,
+      "rsi": 63.1,
       "risk": "High",
       "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
-      "ticker": "QUBT",
+      "ticker": "ORCL",
       "signal": "HOLD",
       "score": 53,
-      "price": 5.28,
-      "change_percent": -3.3,
-      "rsi": 57.1,
+      "price": 112.42,
+      "change_percent": 3.79,
+      "rsi": 59.3,
       "risk": "High",
       "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
-      "ticker": "MU",
-      "signal": "HOLD",
-      "score": 53,
-      "price": 739.65,
-      "change_percent": -2.26,
-      "rsi": 52.9,
-      "risk": "High",
-      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, high volatility."
-    },
-    {
-      "ticker": "BRK.B",
+      "ticker": "V",
       "signal": "HOLD",
       "score": 52,
-      "price": 561.38,
-      "change_percent": 0.12,
-      "rsi": 39.2,
+      "price": 418.96,
+      "change_percent": 0.46,
+      "rsi": 45.0,
+      "risk": "Low",
+      "reason": "Below 20-day trend, positive intermediate trend."
+    },
+    {
+      "ticker": "MA",
+      "signal": "HOLD",
+      "score": 52,
+      "price": 642.64,
+      "change_percent": 0.43,
+      "rsi": 39.1,
       "risk": "Low",
       "reason": "Below 20-day trend, positive intermediate trend."
     },
@@ -195,200 +185,210 @@
       "ticker": "LLY",
       "signal": "HOLD",
       "score": 52,
-      "price": 1363.35,
-      "change_percent": -0.84,
-      "rsi": 49.7,
+      "price": 1331.11,
+      "change_percent": -1.21,
+      "rsi": 35.9,
       "risk": "Low",
       "reason": "Below 20-day trend, positive intermediate trend."
     },
     {
-      "ticker": "COST",
+      "ticker": "MU",
       "signal": "HOLD",
-      "score": 52,
-      "price": 1036.56,
-      "change_percent": -1.17,
-      "rsi": 40.0,
-      "risk": "Low",
-      "reason": "Below 20-day trend, positive intermediate trend."
-    },
-    {
-      "ticker": "TSLA",
-      "signal": "HOLD",
-      "score": 47,
-      "price": 362.57,
-      "change_percent": 3.84,
-      "rsi": 41.9,
+      "score": 51,
+      "price": 801.79,
+      "change_percent": 7.87,
+      "rsi": 69.7,
       "risk": "High",
-      "reason": "Below 20-day trend, positive intermediate trend, high volatility."
+      "reason": "Above 20-day trend, weak intermediate trend, strong one-month strength, high volatility."
     },
     {
       "ticker": "AAPL",
       "signal": "HOLD",
       "score": 46,
-      "price": 332.67,
-      "change_percent": -1.77,
-      "rsi": 34.1,
+      "price": 326.57,
+      "change_percent": -0.34,
+      "rsi": 21.7,
       "risk": "Low",
       "reason": "Below 20-day trend, positive intermediate trend, weak momentum."
     },
     {
-      "ticker": "NFLX",
+      "ticker": "BRK.B",
+      "signal": "HOLD",
+      "score": 46,
+      "price": 558.17,
+      "change_percent": 0.71,
+      "rsi": 30.7,
+      "risk": "Low",
+      "reason": "Below 20-day trend, positive intermediate trend, weak momentum."
+    },
+    {
+      "ticker": "COST",
+      "signal": "HOLD",
+      "score": 46,
+      "price": 1013.51,
+      "change_percent": 0.17,
+      "rsi": 26.3,
+      "risk": "Low",
+      "reason": "Below 20-day trend, positive intermediate trend, weak momentum."
+    },
+    {
+      "ticker": "AMD",
+      "signal": "HOLD",
+      "score": 45,
+      "price": 454.45,
+      "change_percent": 9.3,
+      "rsi": 58.4,
+      "risk": "High",
+      "reason": "Above 20-day trend, weak intermediate trend, healthy momentum, negative one-month momentum."
+    },
+    {
+      "ticker": "AVGO",
+      "signal": "HOLD",
+      "score": 43,
+      "price": 360.68,
+      "change_percent": 3.07,
+      "rsi": 72.0,
+      "risk": "High",
+      "reason": "Above 20-day trend, weak intermediate trend, high volatility."
+    },
+    {
+      "ticker": "MRVL",
+      "signal": "HOLD",
+      "score": 43,
+      "price": 159.15,
+      "change_percent": 6.7,
+      "rsi": 68.1,
+      "risk": "High",
+      "reason": "Above 20-day trend, weak intermediate trend, high volatility."
+    },
+    {
+      "ticker": "AMZN",
       "signal": "SELL",
       "score": 38,
-      "price": 59.41,
-      "change_percent": -4.01,
-      "rsi": 54.9,
+      "price": 250.29,
+      "change_percent": -0.23,
+      "rsi": 56.3,
       "risk": "Medium",
       "reason": "Below 20-day trend, weak intermediate trend, healthy momentum."
+    },
+    {
+      "ticker": "VRT",
+      "signal": "SELL",
+      "score": 33,
+      "price": 181.13,
+      "change_percent": 7.67,
+      "rsi": 53.6,
+      "risk": "High",
+      "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
       "ticker": "CRWD",
       "signal": "SELL",
       "score": 33,
-      "price": 227.34,
-      "change_percent": -1.75,
-      "rsi": 56.7,
+      "price": 235.13,
+      "change_percent": 1.46,
+      "rsi": 59.1,
       "risk": "High",
       "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
-      "ticker": "SNOW",
+      "ticker": "RKLB",
       "signal": "SELL",
       "score": 33,
-      "price": 278.1,
-      "change_percent": 4.94,
-      "rsi": 52.5,
+      "price": 53.79,
+      "change_percent": -5.66,
+      "rsi": 61.7,
       "risk": "High",
       "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
-      "ticker": "AMZN",
+      "ticker": "TEM",
       "signal": "SELL",
-      "score": 28,
-      "price": 253.28,
-      "change_percent": 0.35,
-      "rsi": 48.1,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend."
-    },
-    {
-      "ticker": "ISRG",
-      "signal": "SELL",
-      "score": 28,
-      "price": 410.35,
-      "change_percent": 1.91,
-      "rsi": 47.0,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend."
+      "score": 33,
+      "price": 58.37,
+      "change_percent": 6.3,
+      "rsi": 57.3,
+      "risk": "High",
+      "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
       "ticker": "RXRX",
       "signal": "SELL",
-      "score": 25,
-      "price": 2.77,
-      "change_percent": -0.72,
-      "rsi": 53.2,
+      "score": 33,
+      "price": 2.69,
+      "change_percent": 0.0,
+      "rsi": 51.6,
       "risk": "High",
-      "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, negative one-month momentum."
+      "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     },
     {
-      "ticker": "SCHG",
+      "ticker": "QUBT",
       "signal": "SELL",
-      "score": 20,
-      "price": 31.23,
-      "change_percent": -1.26,
-      "rsi": 39.0,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend, negative one-month momentum."
-    },
-    {
-      "ticker": "GOOGL",
-      "signal": "SELL",
-      "score": 20,
-      "price": 266.59,
-      "change_percent": -0.84,
-      "rsi": 39.7,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend, negative one-month momentum."
-    },
-    {
-      "ticker": "ASML",
-      "signal": "SELL",
-      "score": 20,
-      "price": 1271.57,
-      "change_percent": -3.16,
-      "rsi": 37.7,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend, negative one-month momentum."
-    },
-    {
-      "ticker": "CEG",
-      "signal": "SELL",
-      "score": 20,
-      "price": 235.7,
-      "change_percent": 4.32,
-      "rsi": 41.7,
-      "risk": "Medium",
-      "reason": "Below 20-day trend, weak intermediate trend, negative one-month momentum."
+      "score": 33,
+      "price": 5.05,
+      "change_percent": -2.88,
+      "rsi": 56.5,
+      "risk": "High",
+      "reason": "Below 20-day trend, weak intermediate trend, healthy momentum, high volatility."
     }
   ],
   "starter_allocation": [
     {
-      "ticker": "V",
+      "ticker": "PANW",
       "amount": 12.5,
-      "reason": "Score 82 \u2022 Low risk"
+      "reason": "Score 75 \u2022 High risk"
     },
     {
-      "ticker": "PANW",
+      "ticker": "RBLX",
       "amount": 7.5,
-      "reason": "Score 75 \u2022 High risk"
+      "reason": "Score 71 \u2022 Medium risk"
     }
   ],
   "market_notes": [
     "5% of the watchlist qualifies as Buy.",
-    "Average score is 38/100: Defensive.",
-    "V leads with 82/100."
+    "Average score is 43/100: Defensive.",
+    "PANW leads with 75/100."
   ],
   "sectors": [
     {
-      "name": "Consumer Discretionary",
-      "ticker": "XLY",
-      "change_percent": -1.62
-    },
-    {
       "name": "Semiconductors",
       "ticker": "SMH",
-      "change_percent": -1.99
+      "change_percent": -0.8
     },
     {
       "name": "Technology",
       "ticker": "XLK",
-      "change_percent": -2.57
+      "change_percent": -2.69
     },
     {
-      "name": "Industrials",
-      "ticker": "XLI",
-      "change_percent": -2.85
-    },
-    {
-      "name": "Healthcare",
-      "ticker": "XLV",
-      "change_percent": -3.74
+      "name": "Consumer Discretionary",
+      "ticker": "XLY",
+      "change_percent": -2.9
     },
     {
       "name": "Utilities",
       "ticker": "XLU",
-      "change_percent": -4.55
+      "change_percent": -4.03
+    },
+    {
+      "name": "Healthcare",
+      "ticker": "XLV",
+      "change_percent": -4.06
+    },
+    {
+      "name": "Industrials",
+      "ticker": "XLI",
+      "change_percent": -5.02
     },
     {
       "name": "Financials",
       "ticker": "XLF",
-      "change_percent": -4.6
+      "change_percent": -5.39
     },
     {
       "name": "Energy",
       "ticker": "XLE",
-      "change_percent": -6.74
+      "change_percent": -8.96
     }
   ],
   "news": [],
@@ -1114,11 +1114,11 @@
     },
     {
       "date": "2026-12-16",
-      "score": 38,
+      "score": 43,
       "buy_percent": 5,
-      "hold_percent": 44,
-      "sell_percent": 51,
-      "leader": "V"
+      "hold_percent": 52,
+      "sell_percent": 43,
+      "leader": "PANW"
     }
   ]
 }
