@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:46:15.405685+00:00",
+  "generated_at": "2026-12-16T06:30:25.296270+00:00",
   "market_status": "Latest available close",
   "market_temperature": {
     "label": "Defensive",
@@ -18,6 +18,11 @@
       "label": "Nasdaq 100",
       "value": "631.80 (-1.37%)",
       "change_percent": -1.37
+    },
+    {
+      "label": "VIX",
+      "value": "24.61",
+      "change_percent": -5.85
     },
     {
       "label": "Russell 2000",
@@ -395,14 +400,6 @@
     "total_gain": 0.0
   },
   "history": [
-    {
-      "date": "2026-08-05",
-      "score": 55,
-      "buy_percent": 29,
-      "hold_percent": 49,
-      "sell_percent": 22,
-      "leader": "MA"
-    },
     {
       "date": "2026-08-07",
       "score": 57,
@@ -1109,6 +1106,14 @@
     },
     {
       "date": "2026-12-15",
+      "score": 38,
+      "buy_percent": 5,
+      "hold_percent": 44,
+      "sell_percent": 51,
+      "leader": "V"
+    },
+    {
+      "date": "2026-12-16",
       "score": 38,
       "buy_percent": 5,
       "hold_percent": 44,
