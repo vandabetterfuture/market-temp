@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-13",
-    "score": 58,
-    "buy_percent": 32,
-    "hold_percent": 49,
-    "sell_percent": 19,
-    "leader": "NVDA"
-  },
-  {
     "date": "2026-08-14",
     "score": 58,
     "buy_percent": 29,
@@ -718,5 +710,13 @@
     "hold_percent": 37,
     "sell_percent": 29,
     "leader": "AVGO"
+  },
+  {
+    "date": "2026-12-23",
+    "score": 55,
+    "buy_percent": 32,
+    "hold_percent": 44,
+    "sell_percent": 24,
+    "leader": "CRWD"
   }
 ]
