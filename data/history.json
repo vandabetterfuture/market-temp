@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-14",
-    "score": 58,
-    "buy_percent": 29,
-    "hold_percent": 51,
-    "sell_percent": 20,
-    "leader": "CEG"
-  },
-  {
     "date": "2026-08-17",
     "score": 57,
     "buy_percent": 32,
@@ -718,5 +710,13 @@
     "hold_percent": 44,
     "sell_percent": 24,
     "leader": "CRWD"
+  },
+  {
+    "date": "2026-12-24",
+    "score": 58,
+    "buy_percent": 32,
+    "hold_percent": 55,
+    "sell_percent": 13,
+    "leader": "PANW"
   }
 ]
