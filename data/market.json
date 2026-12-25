@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T19:29:40.008015+00:00",
+  "generated_at": "2026-12-25T19:16:53.855692+00:00",
   "market_status": "Latest available close",
   "market_temperature": {
     "label": "Neutral / Selective",
-    "score": 58,
+    "score": 59,
     "buy_percent": 32,
     "hold_percent": 55,
     "sell_percent": 13
@@ -282,6 +282,16 @@
       "reason": "Above 20-day trend, weak intermediate trend, healthy momentum."
     },
     {
+      "ticker": "CEG",
+      "signal": "HOLD",
+      "score": 56,
+      "price": 280.65,
+      "change_percent": -0.36,
+      "rsi": 69.2,
+      "risk": "Medium",
+      "reason": "Above 20-day trend, weak intermediate trend, strong one-month strength."
+    },
+    {
       "ticker": "NVDA",
       "signal": "HOLD",
       "score": 53,
@@ -320,16 +330,6 @@
       "rsi": 46.2,
       "risk": "Medium",
       "reason": "Above 20-day trend, weak intermediate trend."
-    },
-    {
-      "ticker": "ETN",
-      "signal": "HOLD",
-      "score": 48,
-      "price": 335.28,
-      "change_percent": -0.18,
-      "rsi": 46.2,
-      "risk": "Medium",
-      "reason": "Above 20-day trend, weak intermediate trend."
     }
   ],
   "starter_allocation": [
@@ -351,7 +351,7 @@
   ],
   "market_notes": [
     "32% of the watchlist qualifies as Buy.",
-    "Average score is 58/100: Neutral / Selective.",
+    "Average score is 59/100: Neutral / Selective.",
     "PANW leads with 85/100."
   ],
   "sectors": [
@@ -405,14 +405,6 @@
     "total_gain": 0.0
   },
   "history": [
-    {
-      "date": "2026-08-17",
-      "score": 57,
-      "buy_percent": 32,
-      "hold_percent": 46,
-      "sell_percent": 22,
-      "leader": "CEG"
-    },
     {
       "date": "2026-08-18",
       "score": 57,
@@ -1120,6 +1112,14 @@
     {
       "date": "2026-12-24",
       "score": 58,
+      "buy_percent": 32,
+      "hold_percent": 55,
+      "sell_percent": 13,
+      "leader": "PANW"
+    },
+    {
+      "date": "2026-12-25",
+      "score": 59,
       "buy_percent": 32,
       "hold_percent": 55,
       "sell_percent": 13,
