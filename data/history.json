@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-19",
-    "score": 58,
-    "buy_percent": 32,
-    "hold_percent": 49,
-    "sell_percent": 19,
-    "leader": "MSFT"
-  },
-  {
     "date": "2026-08-20",
     "score": 57,
     "buy_percent": 32,
@@ -718,5 +710,13 @@
     "hold_percent": 54,
     "sell_percent": 17,
     "leader": "CRWD"
+  },
+  {
+    "date": "2026-12-29",
+    "score": 57,
+    "buy_percent": 32,
+    "hold_percent": 46,
+    "sell_percent": 22,
+    "leader": "META"
   }
 ]
