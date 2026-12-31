@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-21",
-    "score": 54,
-    "buy_percent": 27,
-    "hold_percent": 44,
-    "sell_percent": 29,
-    "leader": "ANET"
-  },
-  {
     "date": "2026-08-24",
     "score": 53,
     "buy_percent": 27,
@@ -717,6 +709,14 @@
     "buy_percent": 30,
     "hold_percent": 32,
     "sell_percent": 38,
+    "leader": "META"
+  },
+  {
+    "date": "2026-12-31",
+    "score": 49,
+    "buy_percent": 24,
+    "hold_percent": 39,
+    "sell_percent": 37,
     "leader": "META"
   }
 ]
